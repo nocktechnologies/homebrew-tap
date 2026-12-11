@@ -1,9 +1,9 @@
 class Nockguard < Formula
   desc "MCP firewall for AI agent fleets: per-agent tool policies and audit trails"
   homepage "https://github.com/nocktechnologies/nockguard"
-  url "https://github.com/nocktechnologies/nockguard/archive/refs/tags/v0.12.2.tar.gz"
+  url "https://github.com/nocktechnologies/nockguard/archive/refs/tags/v0.12.3.tar.gz"
 
-  sha256 "3085a0dd27af3470e3fac3aeccf3c46ce3ef697f0efc179f0203a2b14fcbf9c4"
+  sha256 "8d6a637d6248369315c7558f5a10d4b656ae12a85e615facb20b9429af72c139"
   license "MIT"
   depends_on "go" => :build
 
