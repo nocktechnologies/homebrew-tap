@@ -1,9 +1,9 @@
 class Nocklock < Formula
   desc "Fence your AI agents: control secrets, filesystem, and network access"
   homepage "https://github.com/nocktechnologies/nocklock"
-  url "https://github.com/nocktechnologies/nocklock/archive/refs/tags/v1.2.0.tar.gz"
+  url "https://github.com/nocktechnologies/nocklock/archive/refs/tags/v1.2.1.tar.gz"
 
-  sha256 "b9cb08e765e88c33b22a2459bbd8476c8d5cbc79a393c1dc4463f5918a0083d7"
+  sha256 "b45d85485ab71a65b9fdcd732419042bc68f1ade79e9fe40017344422810bf31"
   license "MIT"
   depends_on "go" => :build
 
